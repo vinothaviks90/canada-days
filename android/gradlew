@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec /home/hatch/workspace/tools/gradle-8.10.2/bin/gradle "$@"

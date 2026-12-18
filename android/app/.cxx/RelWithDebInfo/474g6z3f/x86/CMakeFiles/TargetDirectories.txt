@@ -1,0 +1,2 @@
+/home/hatch/workspace/CanadaDays/android/app/.cxx/RelWithDebInfo/474g6z3f/x86/CMakeFiles/edit_cache.dir
+/home/hatch/workspace/CanadaDays/android/app/.cxx/RelWithDebInfo/474g6z3f/x86/CMakeFiles/rebuild_cache.dir
